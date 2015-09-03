@@ -1,0 +1,2 @@
+Given what we have discussed about the steps of problem solving- what do you predict are the expectations regarding problem solving and writing programs in this class? Why? 
+In this class problem solving on your own is going to be expected. Coding is easy to manipulate and do several trials, so you could spend several hours trying different lines to reach goal.
